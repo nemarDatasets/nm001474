@@ -1,0 +1,56 @@
+{
+  "TaskName": "unknown",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 44,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 7,
+  "RecordingDuration": 175.9,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 22,
+  "ManufacturersModelName": "HITACHI4000/7000 HB",
+  "Manufacturer": "Hitachi",
+  "SoftwareFilters": {
+    "band-pass (NIRS-KIT NR_filter, source preprocessSet)": {
+      "low cutoff (Hz)": 0.01,
+      "high cutoff (Hz)": 0.08
+    }
+  },
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        695,
+        830
+      ],
+      "Confidence": "paper",
+      "Source": "medRxiv preprint doi:10.64898/2026-03.26349326 \"Developmental tuning of prefrontal network fluctuations marks functional maturation in infancy\" (read via Exa contents; 48 infants, matches 48 files)",
+      "Quote": "fNIRS signals were collected using a multichannel fNIRS system (ETG-one, Hitachi) operating at two wavelengths (695 and 830 nm) with a sampling frequency of 10 Hz.",
+      "Note": "Also consistent with sibling release mendeley_c3sdcp2m5b (same lab; 14 files value-identical) whose Hitachi headers state Wave[nm] 695 830."
+    },
+    "hb_unit": {
+      "Value": "mM*mm",
+      "Confidence": "software-convention",
+      "Source": "https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sutoko et al. 2018 Neurophotonics 5(4):045001, doi:10.1117/1.NPh.5.4.045001, PMC6181242 (Hitachi R&D authors; Europe PMC fullTextXML)",
+      "Quote": "plttyp{2}='dCHb [mM mm]';  |  \"...they set a flag when a difference of amplitude between two consecutive samples was higher than 0.1 mmol mm.\" || the detected optical density data were converted into the product of hemoglobin concentration change and optical path length, which we define as ΔCO2H",
+      "Note": "Hitachi ETG Hb exports carry no unit line; the vendor convention (Hitachi POTATo platform + Hitachi-author papers) is mM*mm (concentration change x unknown optical path length). Magnitude is consistent (median |x| ~0.05-0.3) but cannot by itself separate mM*mm from uM. Not convertible to M without a path length. Files are NIRS-KIT structs, system \"HITACHI4000/7000 HB\" (stated in each file). derived-from-data test (fu2, 5 Nov): mendeley_c3sdcp2m5b 11.mat (NIRS-KIT struct, system \"HITACHI4000/7000 HB\") oxyData vs 11_HBM_Probe1_Oxy.csv (Hitachi export) -> shape 4857x22 both, max|diff| = 0.0, median ratio 1.0: NIRS-KIT copies the Hitachi Hb values unscaled. Data are preprocessed (preprocessSet: detrend, motion correction, 0.01-0.08 Hz band-pass); SUB41 median |HbO| 0.051."
+    },
+    "sampling_frequency": {
+      "Value": 10,
+      "Confidence": "stated",
+      "Source": "a release file (.mat) nirsdata.T",
+      "Quote": "T 0.1"
+    },
+    "device": {
+      "Value": "Hitachi ETG-one",
+      "Confidence": "paper",
+      "Source": "doi:10.64898/2026-03.26349326",
+      "Quote": "multichannel fNIRS system (ETG-one, Hitachi)"
+    },
+    "layout": {
+      "Value": "3x5 probe, 8 sources + 7 detectors, 22 channels, 3 cm",
+      "Confidence": "paper",
+      "Source": "doi:10.64898/2026-03.26349326 + SUB41.mat probeSet \"3x5\"",
+      "Quote": "The setup included 8 source probes and 7 receiving probes, spaced 3 cm apart"
+    }
+  },
+  "SNIRFContainerNotes": "HbO and HbR are in /nirs/data1, ordered by source-detector pair. No value was changed. Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}

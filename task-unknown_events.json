@@ -1,0 +1,25 @@
+{
+  "onset": {
+    "Description": "Onset of the event relative to the first sample of the SNIRF time vector (SNIRF stim onsets minus time[0])",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "1": "meaning not stated in the source",
+      "2": "meaning not stated in the source",
+      "3": "meaning not stated in the source",
+      "4": "meaning not stated in the source",
+      "5": "meaning not stated in the source",
+      "6": "meaning not stated in the source",
+      "7": "meaning not stated in the source"
+    }
+  },
+  "value": {
+    "Description": "Stimulus amplitude / marker value as stored in the source file"
+  }
+}
