@@ -1,9 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Intra-prefrontal cortex development in the first half year after birth",
+  "description": "A BIDS-NIRS (SNIRF) derivative release of an infant functional near-infrared spectroscopy dataset examining intra-prefrontal cortex development in the first half year after birth. It contains preprocessed oxygenated and deoxygenated haemoglobin concentration changes from 48 recordings acquired with a Hitachi system over a prefrontal probe. Signals were previously processed with NIRS-KIT (cropping, detrending, motion correction, 0.01-0.08 Hz band-pass filtering) and are retained unchanged.",
+  "methods_description": "Recordings were acquired with a Hitachi HITACHI4000/7000 HB fNIRS system using a 3x5 prefrontal probe (8 sources, 7 detectors, 22 channels, 3 cm spacing) at 10 Hz. Released HbO and HbR signals were preprocessed with NIRS-KIT preprocessSet and converted to SNIRF without further modification.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "李, 康慧": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "brain development"
+    },
+    {
+      "term": "hemoglobin"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/ts9bgxht4z.1",
@@ -26,14 +53,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Intra-prefrontal cortex development in the first half year after birth",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "66.93 MB (49 files)"
   ],
@@ -42,34 +66,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 48 infants in the first half year after birth, acquired with a Hitachi ETG-one system to study development of intra-prefrontal cortex activity. This BIDS-NIRS (SNIRF) derivative holds oxygenated and deoxygenated haemoglobin concentration changes that the original depositor had already preprocessed with NIRS-KIT, so the copy contains no raw light intensities.",
-  "methods_description": "Recordings were made with a Hitachi ETG-one multichannel fNIRS system at two wavelengths (695 and 830 nm) and a 10 Hz sampling rate. The probe was a 3x5 layout with 8 sources and 7 detectors spaced 3 cm apart, giving 22 channels. The released HbO and HbR signals were preprocessed with NIRS-KIT (segment crop, detrend, motion correction, 0.01-0.08 Hz band-pass filter) and converted unchanged to SNIRF.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "infant development"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "hemoglobin"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    }
-  ],
-  "source_hash": "f9631a0699bac3ca99e184093f46d043a5f7dc29f722c0eec6969a4531ef0b28"
+  "source_hash": "a849e5eecb0a296d96434a86b713961bb8c141b4cc92f6676d063f4d553abda4"
 }
