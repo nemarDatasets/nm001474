@@ -1,2 +1,5 @@
-1.0.0 2026-12-15
-  - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
+1.0.1	2026-12-20
+	- Removed private repository CodeURL from GeneratedBy, removed stale boilerplate and dangling code/ references from README, renamed README to README.md with explicit per-recording channel counts (44 NIRS / 66 total channels) and File Organization section, wrote official CC-BY-4.0 LICENSE text, and formatted CHANGES with tabs.
+
+1.0.0	2026-12-15
+	- Initial BIDS-NIRS (SNIRF) derivative release with scrubbed recording headers, NeuralReport QC, and verified SourceDatasets and EthicsApprovals.

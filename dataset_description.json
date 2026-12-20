@@ -17,10 +17,8 @@
       "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The repository record does not describe how these values were produced from the measured intensities. This copy's README records, from the release's own files or the associated paper: \"the Hb signals in every source file are already preprocessed by NIRS-KIT (preprocessSet: segment crop, detrend, motion correction, band-pass filter 0.01-0.08 Hz); this copy keeps them as published, so they are not raw data.\" Source format as read by the converter: NIRS-KIT-style MATLAB structs."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "92eb964162",
-      "CodeURL": "https://github.com/nemarDatasets/nm000837/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for this NEMAR dataset"
+      "Name": "BIDS-NIRS SNIRF converter",
+      "Description": "Conversion of the public Mendeley Data fNIRS release to BIDS-NIRS (SNIRF)."
     }
   ],
   "SourceDatasets": [
@@ -31,7 +29,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite 李, 康慧. \"Intra-prefrontal cortex development in the first half year after birth\". https://data.mendeley.com/datasets/ts9bgxht4z, and this NEMAR deposit.",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "Ethics Committee of the Xi’an People’s Hospital (Xi’an Fourth Hospital) (approval number KJLL-Z-K-2024047)"
   ]
