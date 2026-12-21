@@ -20,6 +20,6 @@
     }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Condition index (1-7) matching trial_type"
   }
 }
