@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intra-prefrontal cortex development in the first half year after birth",
-  "description": "This dataset provides infant functional near-infrared spectroscopy (fNIRS) recordings of the prefrontal cortex during the first six months after birth, converted to BIDS-NIRS (SNIRF) format. It contains preprocessed oxygenated and deoxygenated hemoglobin concentration changes from 48 recordings acquired with a Hitachi system and a 3x5 prefrontal probe. The data support the study of intra-prefrontal network development and functional maturation in early infancy.",
-  "methods_description": "Recordings were acquired with a Hitachi HITACHI4000/7000 HB fNIRS system using a 3x5 prefrontal probe (8 sources, 7 detectors, 22 channels, 3 cm spacing) at 10 Hz. Released HbO and HbR signals were preprocessed with NIRS-KIT (segment cropping, detrending, motion correction, 0.01-0.08 Hz band-pass filtering) and converted unchanged to SNIRF.",
+  "description": "Infant functional near-infrared spectroscopy (fNIRS) recordings from 48 participants, characterizing development of intra-prefrontal cortex activity in the first half year after birth. The BIDS-NIRS (SNIRF) derivative holds preprocessed oxygenated and deoxygenated hemoglobin concentration changes (0.01-0.08 Hz band-pass) from a 3x5 prefrontal probe sampled at 10 Hz. It is a conversion of a public Mendeley Data release and is associated with a preprint on developmental tuning of prefrontal network fluctuations.",
+  "methods_description": "Recordings were acquired with a Hitachi HITACHI4000/7000 HB fNIRS system using a 3x5 prefrontal probe (8 sources, 7 detectors, 22 channels, 3 cm spacing; 695 and 830 nm) at 10 Hz. Signals were preprocessed with NIRS-KIT (segment crop, detrend, motion correction, 0.01-0.08 Hz band-pass) before release and converted to SNIRF unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "hemoglobin"
     },
     {
-      "term": "functional maturation"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5db050d91293810d896066c2d23b352244619f3979f2d64bb22f85054f32227b"
+  "source_hash": "13ae36f2ba15fc6c369d1cbc940a98b857e62c1082a8bb3721d23276a9a2ba63"
 }
