@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intra-prefrontal cortex development in the first half year after birth",
-  "description": "A BIDS-NIRS (SNIRF) derivative release of a public Mendeley Data infant fNIRS dataset investigating development within the prefrontal cortex during the first six months after birth. It contains 48 recordings acquired with a Hitachi system over a 3x5 prefrontal probe (22 channels, 10 Hz), provided as author-preprocessed HbO and HbR concentration changes. The signals were band-pass filtered (0.01-0.08 Hz) and motion-corrected before release.",
-  "methods_description": "Infant prefrontal fNIRS recorded with a Hitachi HITACHI4000/7000 HB system using a 3x5 probe (8 sources, 7 detectors, 22 channels, 3 cm spacing) at 10 Hz. Released HbO/HbR signals were preprocessed with NIRS-KIT (segment cropping, detrending, motion correction, 0.01-0.08 Hz band-pass) and converted unchanged to SNIRF.",
+  "description": "A BIDS-NIRS (SNIRF) derivative release of a public Mendeley Data fNIRS dataset on prefrontal cortex development in infants during the first half year after birth. It contains 48 recordings of preprocessed oxygenated and deoxygenated hemoglobin concentration changes, sampled at 10 Hz over 22 channels covering a prefrontal probe. Signals were preprocessed with NIRS-KIT (cropping, detrending, motion correction, 0.01-0.08 Hz band-pass) before release and are kept unchanged in this copy.",
+  "methods_description": "Recordings were acquired with a Hitachi HITACHI4000/7000 HB fNIRS system using a 3x5 prefrontal probe (8 sources, 7 detectors, 22 source-detector pairs, 3 cm spacing; 695 and 830 nm) at 10 Hz. The released HbO and HbR signals were preprocessed with NIRS-KIT preprocessSet (segment crop, detrend, motion correction, band-pass 0.01-0.08 Hz) and converted to SNIRF without further filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "93339a2b34be8499787b71441c8986bf863d79160eb92e91dfc576ddfdde4fd0"
+  "source_hash": "d36d2cf268aea20d86ecc59588d0dc37d3fff6e9e8b43b688db17f504af1779e"
 }
