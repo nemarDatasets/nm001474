@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001474-blue)](https://doi.org/10.82901/nemar.nm001474)
+
 # Intra-prefrontal cortex development in the first half year after birth
 
 BIDS-NIRS (SNIRF) derivative release of the public Mendeley Data infant fNIRS dataset (DOI: https://doi.org/10.17632/ts9bgxht4z.1, version 1), associated with preprint https://doi.org/10.64898/2026.03.25.26349326.
