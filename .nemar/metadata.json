@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intra-prefrontal cortex development in the first half year after birth",
-  "description": "A BIDS-NIRS (SNIRF) derivative release of an infant functional near-infrared spectroscopy dataset examining intra-prefrontal cortex development in the first half year after birth. It contains preprocessed oxygenated and deoxygenated haemoglobin concentration changes from 48 recordings acquired with a Hitachi system over a prefrontal probe. Signals were previously processed with NIRS-KIT (cropping, detrending, motion correction, 0.01-0.08 Hz band-pass filtering) and are retained unchanged.",
-  "methods_description": "Recordings were acquired with a Hitachi HITACHI4000/7000 HB fNIRS system using a 3x5 prefrontal probe (8 sources, 7 detectors, 22 channels, 3 cm spacing) at 10 Hz. Released HbO and HbR signals were preprocessed with NIRS-KIT preprocessSet and converted to SNIRF without further modification.",
+  "description": "This dataset provides infant functional near-infrared spectroscopy (fNIRS) recordings of the prefrontal cortex during the first six months after birth, converted to BIDS-NIRS (SNIRF) format. It contains preprocessed oxygenated and deoxygenated hemoglobin concentration changes from 48 recordings acquired with a Hitachi system and a 3x5 prefrontal probe. The data support the study of intra-prefrontal network development and functional maturation in early infancy.",
+  "methods_description": "Recordings were acquired with a Hitachi HITACHI4000/7000 HB fNIRS system using a 3x5 prefrontal probe (8 sources, 7 detectors, 22 channels, 3 cm spacing) at 10 Hz. Released HbO and HbR signals were preprocessed with NIRS-KIT (segment cropping, detrending, motion correction, 0.01-0.08 Hz band-pass filtering) and converted unchanged to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "hemoglobin"
     },
     {
-      "term": "SNIRF"
+      "term": "functional maturation"
     }
   ],
   "related_identifiers": [
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a849e5eecb0a296d96434a86b713961bb8c141b4cc92f6676d063f4d553abda4"
+  "source_hash": "5db050d91293810d896066c2d23b352244619f3979f2d64bb22f85054f32227b"
 }
