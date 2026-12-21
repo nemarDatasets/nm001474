@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intra-prefrontal cortex development in the first half year after birth",
-  "description": "Infant functional near-infrared spectroscopy (fNIRS) recordings from 48 participants, characterizing development of intra-prefrontal cortex activity in the first half year after birth. The BIDS-NIRS (SNIRF) derivative holds preprocessed oxygenated and deoxygenated hemoglobin concentration changes (0.01-0.08 Hz band-pass) from a 3x5 prefrontal probe sampled at 10 Hz. It is a conversion of a public Mendeley Data release and is associated with a preprint on developmental tuning of prefrontal network fluctuations.",
-  "methods_description": "Recordings were acquired with a Hitachi HITACHI4000/7000 HB fNIRS system using a 3x5 prefrontal probe (8 sources, 7 detectors, 22 channels, 3 cm spacing; 695 and 830 nm) at 10 Hz. Signals were preprocessed with NIRS-KIT (segment crop, detrend, motion correction, 0.01-0.08 Hz band-pass) before release and converted to SNIRF unchanged.",
+  "description": "A BIDS-NIRS (SNIRF) derivative release of a public Mendeley Data infant fNIRS dataset on prefrontal cortex development in the first half year after birth. It contains preprocessed oxygenated and deoxygenated hemoglobin concentration changes from 48 recordings acquired with a Hitachi system and a 3x5 prefrontal probe at 10 Hz. Signals were cropped, detrended, motion-corrected and band-pass filtered (0.01-0.08 Hz) by the original depositor and are therefore not raw data.",
+  "methods_description": "Infant prefrontal fNIRS recorded with a Hitachi HITACHI4000/7000 HB system (3x5 probe, 8 sources, 7 detectors, 22 channels, 3 cm spacing, 695 and 830 nm) at 10 Hz. Released HbO and HbR values were preprocessed with NIRS-KIT (segment crop, detrending, motion correction, 0.01-0.08 Hz band-pass) and converted unchanged to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,9 +17,7 @@
       "term": "infant"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
       "term": "brain development"
@@ -40,7 +38,7 @@
     {
       "identifier": "10.64898/2026.03.25.26349326",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001474",
@@ -69,5 +67,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "13ae36f2ba15fc6c369d1cbc940a98b857e62c1082a8bb3721d23276a9a2ba63"
+  "source_hash": "65da32fd956e71f6745fd24fd498ebd17c7d7cc3bb09d607a995e05fa3076570"
 }
