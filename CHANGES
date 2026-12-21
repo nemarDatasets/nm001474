@@ -1,8 +1,11 @@
+1.0.5	2026-12-21
+	- Replaced internal provenance field name in CHANGES 1.0.3 with plain wording.
+
 1.0.4	2026-12-21
 	- Corrected README.md event code range from 1-3 to 1-7 to match *_events.tsv and task-unknown_events.json.
 
 1.0.3	2026-12-21
-	- Removed internal FactsProvenance field from all *_nirs.json sidecars.
+	- Removed internal internal provenance metadata field from all *_nirs.json sidecars.
 
 1.0.2	2026-12-20
 	- Standardized *_events.tsv value column (1..7) to match trial_type 1-to-1 across all runs and documented that the 22 MISC channels are total hemoglobin (hbt) channels in README.md.
